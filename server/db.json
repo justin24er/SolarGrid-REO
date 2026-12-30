@@ -1,0 +1,112 @@
+{
+    "users": [
+        {
+            "id": "USR-001",
+            "name": "Justin Eladius",
+            "email": "justineladius@gmail.com",
+            "password": "passwd-jr123",
+            "role": "admin", 
+            "phone": "+255673980285",
+            "status": "active",
+            "createdAt": "2026-11-04"
+        }
+    ],
+
+    "sites": [
+        {
+            "id": "SITE-001",
+            "customerId": "USR-001",
+            "name": "Mikocheni Solar Farm",
+            "location": "Dar es Salaam",
+            "capacity": 500,
+            "capacityUnit": "kW",
+            "installationDate": "2025-06-10",
+            "status": "operational",
+            "createdAt": "2026-12-01"
+        }
+    ],
+
+    "assets": [
+        {
+            "id": "AST-001",
+            "siteId": "SITE-001",
+            "name": "Main Inverter 01",
+            "type": "inverter",
+            "manufacturer": "SolarTech",
+            "serialNumber": "INV-2026-001",
+            "installationDate": "2026-07-01",
+            "condition": "good",
+            "status": "operational"
+        }
+    ],
+
+    "technicians": [
+        {
+            "id": "TECH-001",
+            "name": "Aidan Eladius",
+            "email": "aidaneladius209@gmail.com",
+            "phone": "+255673980303",
+            "specialization": "Solar Electrical Systems",
+            "availability": "available",
+            "status": "active"
+        }
+    ],
+
+    "inspections": [
+        {
+            "id": "INSP-001",
+            "siteId": "SITE-001",
+            "assetId": "AST-001",
+            "technicianId": "TECH-001",
+            "inspectionDate": "2026-12-05",
+            "inspectionType": "routine",
+            "result": "fault-detected",
+            "notes": "Inverter Overheating detected",
+            "status": "completed"
+        }
+    ],
+
+    "workOrders": [
+        {
+            "id": "WO-001",
+            "siteId": "SITE-001",
+            "assetId": "AST-001",
+            "technicianId": "TECH-001",
+            "inspectionId": "INSP-001",
+            "title": "Repair faulty inverter",
+            "description": "Investigate overheating issue.",
+            "priority": "high",
+            "status": "in-progress",
+            "createdAt": "2026-12-05",
+            "dueDate": "2026-12-08",
+            "completedAt": null
+        }
+    ],
+
+    "serviceRequests": [
+        {
+            "id": "REQ-001",
+            "customerId": "USR-001",
+            "siteId": "SITE-001",
+            "assetId": "AST-001",
+            "subject": "Inverter not working",
+            "description": "The inverter has stopped operating",
+            "category": "maintenance",
+            "priority": "high",
+            "status": "pending",
+            "createdAt": "2026-12-05"
+        }
+    ],
+
+    "notifications": [
+        {
+            "id": "NOT-001",
+            "userId": "USR-001",
+            "title": "Maintenance request updated",
+            "message": "Your inverter repair request is now in progress",
+            "type": "maintenance",
+            "read": false,
+            "createdAt": "2026-12-05"
+        }
+    ]
+}
