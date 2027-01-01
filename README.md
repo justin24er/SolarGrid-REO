@@ -1,6 +1,6 @@
 <h1 align="center"><b>SOLARGRID-REO (Renewable Energy Organization)</b></h2>
 <div align="center">
-    <img src="./src/visuals/solar-grid-logo-png.png" width="200" alt="company-logo" />
+    <img src="./src/visuals/SolarGrid-logo-PNG.png" width="200" alt="company-logo" />
     <div align="center">
         <img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=for-the-badge" alt="badges">
         <img src="https://img.shields.io/badge/Domain-Solar_Energy-FACC15?style=for-the-badge" alt="badges">
