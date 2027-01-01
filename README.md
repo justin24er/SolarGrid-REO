@@ -1,4 +1,4 @@
-<h1 align="center"><b>SOLARGRID-REO (Renewable Energy Organization)</b></h2>
+<h1 align="center"><b>SolarGrid-REO (Renewable Energy Organization)</b></h2>
 <div align="center">
     <img src="./src/visuals/SolarGrid-logo-PNG.png" width="200" alt="company-logo" />
     <div align="center">
